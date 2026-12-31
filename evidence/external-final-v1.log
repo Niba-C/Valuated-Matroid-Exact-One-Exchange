@@ -1,0 +1,7 @@
+Checked 10704 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 9840 declarations (--verified)
+Named theorem export and both independent checker subprocesses exited zero.

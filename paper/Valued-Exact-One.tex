@@ -1,0 +1,574 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\score}{\operatorname{score}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\wt}{\operatorname{wt}}
+
+\title{An exact-one symmetric exchange theorem for valuated matroids}
+\author{Shaohang Ni}
+\date{31 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $A,B$ be bases of a finite valuated matroid, let
+$T\subseteq A\setminus B$ and $F\subseteq B\setminus A$, and suppose
+$|T|>|F|$. We prove that one can simultaneously exchange sets
+$U\subseteq T$ and $V\subseteq B\setminus A$ with
+$|U|=|V|$ and $|V\setminus F|=1$, without decreasing the sum of the two basis
+valuations. The initial basis pair need not be optimal.
+This extends the exact-one exchange theorem of
+Akrami--Liu--Raj--V\'egh to arbitrary matroid valuations real-valued on their bases (allowing $-\infty$ off the support),
+and removes the global optimality hypothesis from the corresponding
+valuated statement of Oki--Schwarcz.
+We give a self-contained proof using unique maximum-weight matchings,
+a common-price lemma and a perturbation on one special donor.
+As a consequence, a prescribed-count exchange with forced donors and
+a size bound holds in the lower half of the count range.
+\end{abstract}
+
+\section{Statement and context}
+
+A valuated matroid on a finite ground set $E$, in the maximum
+convention, is a function
+\[
+ \omega:\binom{E}{r}\longrightarrow\R\cup\{-\infty\}
+\]
+with nonempty finite-valued support, satisfying valuated symmetric
+exchange: for finite-valued $I,J$ and $a\in I\setminus J$, there
+is $b\in J\setminus I$ such that $I-a+b$ and $J-b+a$ have
+finite values and
+\begin{equation}\label{eq:exchange}
+ \omega(I-a+b)+\omega(J-b+a)\ge \omega(I)+\omega(J).
+\end{equation}
+Here $I-a+b=(I\setminus\{a\})\cup\{b\}$. We call sets in the
+finite-valued support bases. Values outside $\binom{E}{r}$ may
+also be taken to be $-\infty$.
+Matroid valuations were introduced by Dress and Wenzel
+\cite{DW}; see also Murota \cite{Murota96,Murota03}.
+
+\begin{theorem}[Exact-one exchange]\label{thm:main}
+Let $A,B$ be bases of a finite valuated matroid. Let
+$T\subseteq A\setminus B$, $F\subseteq B\setminus A$ and
+$|T|>|F|$. Put $G=(B\setminus A)\setminus F$.
+There exist $U\subseteq T$ and $V\subseteq B\setminus A$ such that
+\[
+ |U|=|V|,\qquad |V\cap G|=1,
+\]
+both $A'=(A\setminus U)\cup V$ and
+$B'=(B\setminus V)\cup U$ are bases, and
+\[
+ \omega(A')+\omega(B')\ge\omega(A)+\omega(B).
+\]
+\end{theorem}
+
+For the indicator valuation (zero on bases and $-\infty$ otherwise),
+Theorem~\ref{thm:main} is the exchange theorem of
+Akrami--Liu--Raj--V\'egh \cite[Theorem 1.4]{ALRV},
+restated in \cite[Theorem 1.5]{OSv3}. If $A,B$ are disjoint
+and $T=A\cap S$, $F=B\cap S$ for a prescribed set $S$, the
+exchange transfers exactly one net $S$-element from $A$ to $B$.
+
+Oki and Schwarcz \cite[Proposition 5.10]{OSv1} proved a
+corresponding valuated statement for disjoint initial bases
+whose valuation sum is already maximum among partitions
+of their union into two bases. Their argument uses
+valuated matroid intersection duality and the unvaluated
+exchange theorem on a matroid of optimal bases.
+Theorem~\ref{thm:main} has no global optimality hypothesis.
+Our proof first optimizes only an ordinary free pool, then
+extends its prices independently to each special donor.
+It uses a second valuated exchange to recover a tight
+arc in the original free-pool graph.
+
+\section{Matching and price lemmas}
+
+For a vector of prices $p:E\to\R$, write
+$p(S)=\sum_{s\in S}p_s$ and $\omega_p(S)=\omega(S)+p(S)$.
+Adding prices preserves \eqref{eq:exchange}, because the two
+price sums before and after a symmetric exchange agree.
+Restricting the ground set, and fixing a common set of
+elements in every basis under consideration, also preserve
+the exchange axiom whenever the finite-valued support is nonempty.
+
+We begin with an elementary matching form of valuated exchange.
+
+\begin{lemma}[Matching gain]\label{lem:matching}
+Let $I$ be a basis and let $U\subseteq I$, $V\subseteq E\setminus I$
+with $|U|=|V|$. On the bipartite graph with sides $U,V$, give
+the edge $uv$ weight
+\[
+ \delta(u,v)=\omega(I-u+v)-\omega(I)
+\]
+when $I-u+v$ is a basis, and omit the edge otherwise.
+\begin{enumerate}
+\item If $J=(I\setminus U)\cup V$ is a basis, some perfect
+matching has weight at least $\omega(J)-\omega(I)$.
+\item If there is a unique maximum-weight perfect matching $M$,
+then $J$ is a basis and $\omega(J)-\omega(I)=\wt(M)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), induct on $|U|$, the empty case being immediate.
+Choose $v\in V$ and apply \eqref{eq:exchange} to $J,I$ at $v$.
+It supplies $u\in U$ and finite-valued sets
+$J'=J-v+u$, $I'=I-u+v$ with
+$\omega(J')+\omega(I')\ge\omega(J)+\omega(I)$.
+Induction, still using $I$ as the original reference basis,
+provides a matching on $U\setminus\{u\},V\setminus\{v\}$ of
+weight at least $\omega(J')-\omega(I)$. Append $uv$.
+The resulting weight is at least $\omega(J)-\omega(I)$.
+
+For (2), again induct on $|U|$. Choose $uv\in M$ and put
+$U'=U\setminus\{u\}$, $V'=V\setminus\{v\}$.
+The matching $M'=M\setminus\{uv\}$ uniquely maximizes weight
+on $U',V'$; otherwise an alternative could be extended by $uv$.
+By induction, $J'=(I\setminus U')\cup V'$ is a basis with
+$\omega(J')-\omega(I)=\wt(M')$.
+Set $I'=I-u+v$ and apply \eqref{eq:exchange} to $I',J'$ at $v$.
+The partner is either $u$ or some $v'\in V'$.
+
+If it is $u$, the exchanged sets are $I,J$. Thus $J$ is
+finite-valued and
+\[
+ \omega(J)-\omega(I)\ge
+ \omega(I')+\omega(J')-2\omega(I)=\wt(M).
+\]
+Part (1) gives the reverse inequality. If the partner is $v'\in V'$,
+the exchanged sets are $I''=I-u+v'$ and
+$J''=(I\setminus U')\cup(V\setminus\{v'\})$.
+Part (1) on $J''$ gives a matching on $U',V\setminus\{v'\}$.
+Appending $uv'$ gives a matching distinct from $M$ with weight
+at least
+\[
+ \omega(I'')+\omega(J'')-2\omega(I)
+ \ge \omega(I')+\omega(J')-2\omega(I)=\wt(M),
+\]
+a contradiction.
+\end{proof}
+
+We shall use the following local optimality criterion. If every
+finite single exchange from a basis $I$ is nonimproving, then $I$
+globally maximizes the valuation. Indeed, choose a globally
+maximizing basis $J$ with largest $|I\cap J|$. If $J\ne I$,
+apply \eqref{eq:exchange} at an element of $I\setminus J$.
+Local optimality of $I$ and global optimality of $J$ force
+both gains to be zero, so the resulting maximizer on the
+$J$ side has larger intersection with $I$, a contradiction.
+
+\begin{lemma}[Common prices]\label{lem:prices}
+Let $f_1,f_2$ be two valuated matroids on the same finite ground
+set $S$, whose ranks sum to $|S|$. Suppose complementary bases
+$I,J$ maximize $f_1(I)+f_2(J)$ among all complementary basis
+pairs. There exists $p:S\to\R$ such that $I$ maximizes $f_1+p$
+and $J$ maximizes $f_2+p$ individually.
+\end{lemma}
+
+This is the complementary-pair form of the valuated matroid
+intersection optimality criterion \cite[Theorem 6.6]{Murota96}.
+We include a proof requiring only Lemma~\ref{lem:matching}.
+
+\begin{proof}
+Form the directed weighted graph on $I\sqcup J$ with arc $u\to v$
+of weight $f_1(I-u+v)-f_1(I)$ whenever this exchange is finite
+($u\in I$, $v\in J$), and arc $v\to u$ of weight
+$f_2(J-v+u)-f_2(J)$ for the corresponding finite exchange on
+the other basis. Write $w(a,b)$ for an arc weight.
+
+We first exclude a positive-weight directed cycle. Otherwise
+choose a simple cycle $C$ of largest mean arc weight $\mu>0$,
+with minimum length among cycles of that mean. Subtract $\mu$
+from each arc weight. Every directed closed walk has
+nonpositive shifted weight, since it decomposes into simple
+cycles by removing repeated vertices. Introduce a source with
+zero-weight arcs to every vertex, and let $d(z)$ be the largest
+shifted weight of a walk from the source to $z$. This maximum
+is finite and attained: deleting any repeated-vertex closed
+segment does not decrease the shifted weight, so only finitely
+many simple walks need be considered. For every arc $a\to b$,
+\[
+ d(b)\ge d(a)+w(a,b)-\mu.
+\]
+Thus $p_z=-d(z)$ makes every adjusted arc
+$w(a,b)+p_b-p_a$ at most $\mu$.
+
+The sum of adjusted weights around $C$ is unchanged, so every
+arc of $C$ attains $\mu$. There is no other adjusted-tight arc
+between its vertices: a non-successor arc would form a shorter
+cycle with all adjusted weights equal to $\mu$, contrary to
+the choice of $C$.
+The alternating edges of $C$ in each direction form a perfect
+matching, and each is uniquely maximum-weight on its two
+endpoint sets. Indeed, the chosen matching uses only arcs of
+weight $\mu$, whereas any different matching would use a
+strictly smaller adjusted weight. Uniqueness also holds for
+raw weights, because adding prices changes all matchings with
+those endpoint sets by the same constant.
+
+Apply Lemma~\ref{lem:matching}(2) to the two matchings separately.
+Exchanging the red and blue vertices of $C$ gives finite-valued
+complementary bases whose total gain equals the raw weight of
+$C$, namely $\mu|C|>0$. This is impossible. Hence the original
+graph has no positive-weight cycle.
+
+Repeat the longest-walk construction with zero shift. The
+resulting prices make every adjusted arc nonpositive. Since
+$I,J$ are complementary, all finite single exchanges from
+each are represented. The local optimality criterion implies
+the desired individual global maxima.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}
+
+\paragraph{A restricted optimization.}
+We may contract $A\cap B$ and restrict to $A\cup B$:
+the new valuation is obtained by including the common labels
+in every argument. Its finite-valued support and exchange
+axiom are inherited from $\omega$, and restoring the common
+labels preserves all exchange gains. Assume, therefore, that
+the original bases $P,Q$ are disjoint and $E=P\sqcup Q$.
+Write $T_{\rm in},F_{\rm in}$ for the original target and ordinary
+donor sets, and set
+\[
+ J=P\setminus T_{\rm in},\qquad
+ G=Q\setminus F_{\rm in},\qquad S=T_{\rm in}\sqcup F_{\rm in}.
+\]
+
+Assume no required exchange exists. Among complementary basis
+pairs with $J$ in the first basis and $G$ in the second,
+choose one of maximum total valuation and call it $A,B$.
+Put $T=A\cap S$, $F=B\cap S$ and $q=\omega(A)+\omega(B)$.
+Then $|T|=|T_{\rm in}|>|F_{\rm in}|=|F|$ and
+$q\ge\omega(P)+\omega(Q)$.
+
+Every complementary pair $R,L$ with
+$J\subseteq R$ and $R\cap G=\{g\}$ for some $g\in G$
+has total valuation strictly below $q$. Indeed, otherwise
+the net exchange from the original pair,
+$U=P\setminus R$ and $V=R\setminus P$, would satisfy
+$U\subseteq T_{\rm in}$, $V\subseteq Q$, $|V\cap G|=1$,
+$|U|=|V|$, and would not decrease the original total.
+In particular, any such pair would contradict the assumption
+even if its total were merely at least the original total.
+
+\paragraph{The tight free-pool graph.}
+On $S$, use the conditional valuations
+\[
+ f_1(Z)=\omega(J\cup Z),\qquad
+ f_2(Z)=\omega(G\cup Z).
+\]
+The complementary bases $T,F$ maximize their sum. By
+Lemma~\ref{lem:prices} there are common prices $p$ on $S$.
+The directed graph on $S=T\sqcup F$ has, for every finite
+single exchange, arcs
+\[
+\begin{array}{ll}
+ a\to b:\quad \omega(A-a+b)-\omega(A)+p_b-p_a,
+       &a\in T,\ b\in F,\\[2pt]
+ b\to a:\quad \omega(B-b+a)-\omega(B)+p_a-p_b,
+       &a\in T,\ b\in F .
+\end{array}
+\]
+All these weights are nonpositive; call an arc \emph{tight}
+if its weight is zero. For every $a\in T$,
+valuated symmetric exchange of $A,B$ supplies a
+nondecreasing simultaneous exchange. Its partner cannot
+belong to $G$ by the assumption above. It lies in $F$,
+and both corresponding arcs are tight because their sum
+is nonnegative. Since $|T|>|F|$, some strongly connected
+component $K$ of the tight graph satisfies
+\begin{equation}\label{eq:component}
+ |T_K|>|F_K|,\qquad T_K=T\cap K,\quad F_K=F\cap K .
+\end{equation}
+
+\paragraph{Strict prices on special donors.}
+Fix $g\in G$. Enlarge the free pool to $S\cup\{g\}$,
+keeping $J$ fixed in the first basis and now $G\setminus\{g\}$
+fixed in the second. The current allocation is still optimal.
+Allocations leaving $g$ in the second basis have total at most $q$,
+whereas those putting $g$ in the first have total strictly less than $q$.
+There are finitely many. Consequently we can choose
+$\varepsilon>0$ so small that adding reward $\varepsilon$
+to the first-side valuation whenever its free basis contains $g$
+leaves the current allocation optimal. The reward is modular,
+so the exchange axiom is preserved, and Lemma~\ref{lem:prices}
+applies to the modified conditional valuations.
+Let $\widetilde p$ be their common prices.
+
+For an original tight arc $u\to v$ in $S$, its raw gain is unchanged
+by the reward. The difference $d(z)=\widetilde p_z-p_z$ for $z\in S$
+therefore satisfies $d(v)\le d(u)$. Along directed tight paths
+in both directions this forces $d$ to be constant on $K$, say $d_0$.
+For any $a\in T_K$, the new prices give the following inequalities
+whenever the corresponding exchanges are finite:
+\[
+\begin{split}
+ \omega(A-a+g)-\omega(A)+\varepsilon+\widetilde p_g-\widetilde p_a
+   &\le 0,\\
+ \omega(B-g+a)-\omega(B)+\widetilde p_a-\widetilde p_g
+   &\le 0.
+\end{split}
+\]
+Define a price for $g$, relative to the original prices on $S$, by
+\[
+ p_g=\widetilde p_g-d_0+\varepsilon/2 .
+\]
+Since $\widetilde p_a=p_a+d_0$ on $T_K$, substitution gives
+\begin{align}
+ \omega(A-a+g)-\omega(A)+p_g-p_a &\le-\varepsilon/2,\label{eq:strict1}\\
+ \omega(B-g+a)-\omega(B)+p_a-p_g &\le-\varepsilon/2.\label{eq:strict2}
+\end{align}
+This construction is independent for each $g\in G$, because the
+constraints involve only that special label and $T_K$.
+All special prices can thus be fixed at once.
+
+\paragraph{Global optimality on one side.}
+Keep the prices on $F$, $G$ and $T_K$ unchanged. For every
+$a\in A\setminus T_K$, including the fixed labels $J$,
+raise (or assign) its price sufficiently that every finite
+exchange $A-a+b$ with $b\in B$ is nonimproving.
+There are finitely many such exchanges, their donor prices
+are fixed, and increasing $p_a$ decreases each adjusted gain.
+Exchanges out of $T_K$ were already nonpositive by the
+free-pool prices and \eqref{eq:strict1}.
+By local optimality, $A$ is now a global maximizer of $\omega_p$
+on $E$.
+
+We do not assert that $B$ is globally maximizing. We only need
+that every finite blue exchange $B-b+x$ with $x\in T_K$,
+$b\in B$, is nonimproving for $\omega_p$; this holds by the
+unchanged ordinary prices for $b\in F$ and is strict for
+$b\in G$ by \eqref{eq:strict2}.
+
+\paragraph{Two exchanges give a contradiction.}
+Choose a globally maximizing basis $A_0$ of $\omega_p$ with
+\[
+ A\setminus T_K\subseteq A_0\subseteq A\cup F_K
+\]
+that maximizes $|A_0\cap F_K|$. Such bases exist because $A$
+is one of them. All bases have the same cardinality, so
+\eqref{eq:component} implies
+\[
+ |A_0\cap T_K|=|T_K|-|A_0\cap F_K|
+ \ge |T_K|-|F_K|>0.
+\]
+Choose $x\in A_0\cap T_K$ and apply \eqref{eq:exchange}
+for $\omega_p$ to the pair $A_0,B$ at $x$.
+It supplies $b\in B\setminus A_0$ and two finite exchanged
+sets with nondecreasing total. The first gain is nonpositive
+by global optimality of $A_0$; the second is nonpositive by
+the preceding paragraph. Thus both gains vanish.
+
+The partner $b$ cannot be in $G$, by strictness
+\eqref{eq:strict2}. Nor can $b$ be in $F_K$, since
+$A_0-x+b$ would be an admissible global maximizer
+with more $F_K$ labels. Hence $b\in F\setminus F_K$,
+and $b\to x$ is an original ordinary tight arc (both
+prices are unchanged).
+
+Put $C=A_0-x+b$. It is a global maximizer of $\omega_p$ and
+contains $A\setminus T_K$. Apply \eqref{eq:exchange} once more,
+now to $C,A$ at $b\in C\setminus A$. The partner lies in
+$A\setminus C\subseteq T_K$; call it $a$.
+Since both $C,A$ were global maximizers, their two exchanged
+bases also maximize. In particular $A-a+b$ is a global maximizer,
+so $a\to b$ is an original ordinary tight arc.
+Together with $b\to x$ and the tight paths inside $K$ between
+$x$ and $a$, this puts $b$ in $K$, contrary to
+$b\in F\setminus F_K$.
+
+The contradiction proves the theorem, with the net exchange
+relative to the original pair as described in the first
+paragraph. \qed
+
+\section{Consequences and limits}
+
+Taking complements of exchanges gives the following equivalent
+form of Theorem~\ref{thm:main}.
+
+\begin{corollary}\label{cor:nearfull}
+Let $P,Q$ be disjoint bases and let $X\subseteq P$, $Y\subseteq Q$
+with $|X|>|Y|$. There is a symmetric exchange $U\subseteq P$,
+$V\subseteq Q$ with $|X\setminus U|=1$ and $Y\subseteq V$
+whose total valuation does not decrease.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:main} in the orientation $(Q,P)$ with
+target $Q\setminus Y$ and ordinary donors $P\setminus X$.
+Its count hypothesis follows from $|P|=|Q|$.
+Complement the resulting exchange sets within the respective
+bases, and reverse their roles. The complementary exchange
+produces the same unordered pair of new bases.
+\end{proof}
+
+When the initial pair is globally maximizing, the
+valuation inequality in Corollary~\ref{cor:nearfull}
+must be equality. This recovers exactly
+\cite[Proposition 5.10]{OSv1}.
+
+A second consequence supplies a count and size bound in
+a restricted range. We include the elementary multiple-exchange
+ingredient for completeness, rather than invoke it; the general
+valuated multiple exchange theorem is due to Murota \cite{MurotaME}.
+
+\begin{lemma}[Multiple exchange]\label{lem:multi}
+For bases $P,Q$ and $Y\subseteq Q\setminus P$, some
+$U\subseteq P\setminus Q$ with $|U|=|Y|$ can be exchanged
+against $Y$ without decreasing the sum of valuations.
+\end{lemma}
+
+\begin{proof}
+Reduce to disjoint complementary bases as in the main proof.
+Put $H=Q\setminus Y$. Choose $L>0$ larger than the range
+of finite complementary-pair totals and maximize
+\[
+ \omega(R)+\omega(D)+L\bigl(|R\cap Y|+|D\cap H|\bigr)
+\]
+over complementary bases $R,D$.
+Apply Lemma~\ref{lem:prices} to the two valuations
+$\omega+L\one_Y$ and $\omega+L\one_H$,
+where $\one_Y(S)=|S\cap Y|$ and similarly for $H$.
+Let $c$ be the resulting common prices and define
+\[
+ h(W)=\max_{Z\subseteq P}\omega_c(Z\cup W),\qquad W\subseteq Q.
+\]
+Each maximum is finite: starting with $P$, successively insert
+any desired elements of $Q$ by valuated symmetric exchange
+with $Q$, whose partners must lie in $P$.
+
+If $W\subseteq W'\subseteq Q$ and $e\in Q\setminus W'$, apply
+valuated symmetric exchange at $e$ to bases attaining
+$h(W'\cup\{e\})$ and $h(W)$. The partner belongs to $P$.
+Thus
+\[
+ h(W'\cup\{e\})+h(W)\le h(W')+h(W\cup\{e\}).
+\]
+Summing these inequalities while adding elements of $Y$ to
+$H$ and to the empty set yields
+\[
+ h(Y)+h(H)\ge h(Q)+h(\varnothing)
+ =\omega_c(Q)+\omega_c(P).
+\]
+Individual optimality of $R,D$ at common prices, compared
+with bases attaining $h(Y),h(H)$, now gives
+\[
+ \omega(R)+\omega(D)+L(|R\cap Y|+|D\cap H|)
+ \ge \omega(P)+\omega(Q)+L|Q|,
+\]
+where the common total $c(E)$ cancels.
+The choice of $L$ forces the full reward $|Q|$.
+Hence $Y\subseteq R$ and $H\subseteq D$, and the total
+valuation is at least the initial total. The required partner
+is $U=P\setminus R$.
+\end{proof}
+
+\begin{corollary}[Lower count range]\label{cor:lower}
+Let $A,B$ be bases, $X\subseteq A\setminus B$,
+$Y\subseteq B\setminus A$, with $x=|X|$, $y=|Y|$.
+For any integer $p$ satisfying $y\le p\le\lceil x/2\rceil$,
+there are $U\subseteq A\setminus B$, $V\subseteq B\setminus A$
+giving a nondecreasing simultaneous exchange and satisfying
+\[
+ |U\cap X|=p,\qquad Y\subseteq V,\qquad |U|=|V|\le p+y .
+\]
+\end{corollary}
+
+\begin{proof}
+Contract the common labels and restrict to the union, as above.
+Apply Lemma~\ref{lem:multi} to force $V=Y$.
+Write $k=|U\cap X|$ and $h=|U\setminus X|$;
+initially $k\le y\le p$ and $h\le y$.
+At a current pair
+$A'=(A\setminus U)\cup V$, $B'=(B\setminus V)\cup U$,
+if $k<p$, take $T=X\setminus U\subseteq A'$ and
+$F=U\cap X\subseteq B'$ in Theorem~\ref{thm:main}.
+The inequality $|T|>|F|$ follows from $x-k>k$.
+
+Write its exchange as $T'\subseteq T$ against $F'\cup\{g\}$,
+where $F'\subseteq F$ and $g$ is the one special donor.
+Because $|T'|=|F'|+1$, the net $X$ count increases by one.
+The special $g$ either belongs to the untouched part of $B$
+(in which case $V$ grows by $g$ and $h$ is unchanged) or
+belongs to $U\setminus X$ (in which case $V$ is unchanged
+and $h$ decreases by one). In neither case is a member of
+$Y$ returned. Iterating maintains the total valuation,
+keeps $h\le y$, and ends at $k=p$.
+\end{proof}
+
+The lower count range does not establish the full exact-count
+extension proposed in \cite[Section 5.5, Corollary 5.8 and
+following discussion]{OSv1}. Nor does it settle the rank
+bound of their historical Conjecture 1.7. The more recent
+\cite[Proposition 6.20]{OSv3} forces arbitrary $X,Y$
+with $|U|=|V|\le x+y$ for representable matroid valuations,
+and expressly leaves the general valuated extension open.
+The results here do not resolve that full extension.
+They also do not assert a sequence of single-element
+symmetric exchanges.
+
+\paragraph{Formal verification.}
+The main theorem, its arbitrary-overlap reduction, the complement formulation of the Oki--Schwarcz proposition, and the literal $\R\cup\{-\infty\}$ support adapter have been formalized in Lean 4.36.0. The full native build completed 2,139 jobs. The final declarations, including \texttt{exact\_one\_exchange} and \texttt{withBot\_exact\_one\_exchange}, use only the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The exact export of ten named declarations (917,369 records) passed two independent checkers: nanoda checked 10,704 declarations with no typechecking errors, and con-ron accepted 9,840 declarations in verified mode. Both exited successfully; nanoda emitted one pretty-printer diagnostic. The proof source and replay scripts accompany this manuscript. The lower-range corollary is an ordinary mathematical consequence, not a separately kernel-checked declaration. The ordinary proof also received an independent GPT-6.3 Astra senior review. The manuscript has not undergone human peer review, and no priority claim is made.
+
+\paragraph{Acknowledgments and AI disclosure.}
+The research was initiated and coordinated by Shaohang Ni.
+OpenAI's ChatGPT Dot (nicknamed Seed), using GPT reasoning-model
+assistance including GPT-6.3 Astra and GPT-6.2 Astra,
+was used to develop, check and refine the mathematical
+argument and its formalization. The independent AI review
+and proof-checking work is distinguished from human
+peer review.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{ALRV}
+H. Akrami, S. Liu, R. Raj and L. A. V\'egh,
+\emph{Matroids are equitable},
+Combinatorica (2026);
+\href{https://doi.org/10.1007/s00493-026-00217-y}{doi:10.1007/s00493-026-00217-y},
+\href{https://arxiv.org/abs/2507.12100v2}{arXiv:2507.12100v2}.
+
+\bibitem{DW}
+A. W. M. Dress and W. Wenzel,
+\emph{Valuated matroids},
+Advances in Mathematics \textbf{93} (1992), 214--250.
+
+\bibitem{Murota96}
+K. Murota,
+\emph{Convexity and Steinitz's exchange property},
+Advances in Mathematics \textbf{124} (1996), 272--310.
+\href{https://doi.org/10.1006/aima.1996.0084}{doi:10.1006/aima.1996.0084}.
+
+\bibitem{Murota03}
+K. Murota,
+\emph{Discrete Convex Analysis},
+SIAM, Philadelphia, 2003.
+
+\bibitem{MurotaME}
+K. Murota,
+\emph{Multiple exchange property for $M^\natural$-concave functions
+and valuated matroids},
+\href{https://arxiv.org/abs/1608.07021v2}{arXiv:1608.07021v2} (2017).
+
+\bibitem{OSv1}
+T. Oki and T. Schwarcz,
+\emph{Generalizing the multiple exchange property for matroid bases},
+\href{https://arxiv.org/abs/2511.16021v1}{arXiv:2511.16021v1}
+(20 November 2025).
+
+\bibitem{OSv3}
+T. Oki and T. Schwarcz,
+\emph{Generalizing the multiple exchange property for matroid bases},
+\href{https://arxiv.org/abs/2511.16021v3}{arXiv:2511.16021v3}
+(28 July 2026).
+\end{thebibliography}
+
+\end{document}

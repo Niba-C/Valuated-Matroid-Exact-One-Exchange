@@ -1,0 +1,122 @@
+[
+  {
+    "path": "ValuedExchange/Allocation.lean",
+    "sha256": "98ae6f10623b9cf2527bac2c7e0c59191e159ea54aafb6133d915b13861a6608",
+    "lines": 104
+  },
+  {
+    "path": "ValuedExchange/BonusOpt.lean",
+    "sha256": "8534f0a4ec9ae6b0d76040e79d31297e4fd8dc3ada8c5f71f194043614331182",
+    "lines": 83
+  },
+  {
+    "path": "ValuedExchange/Chart.lean",
+    "sha256": "51de25d17734ef2f6b44ffcf96b656fcdf7ae6587697a59fd2b7f32006dd74cf",
+    "lines": 100
+  },
+  {
+    "path": "ValuedExchange/Complement.lean",
+    "sha256": "d9487a89555b6a02cb6fd65dc9a5f603471fa92f470c0a48fced60153fd5b782",
+    "lines": 199
+  },
+  {
+    "path": "ValuedExchange/Component.lean",
+    "sha256": "273eb470787590b4398b4d2c602f60f4f2cd8c8e4f5fd0ce2b5e62c5e9e2de44",
+    "lines": 155
+  },
+  {
+    "path": "ValuedExchange/Core.lean",
+    "sha256": "093a4766def6bb929debf661c4caeb52c2438d0fb7891955681a4529697df0d3",
+    "lines": 194
+  },
+  {
+    "path": "ValuedExchange/CycleMatching.lean",
+    "sha256": "254ec54b4b1443579f82a2a1a7d258c872e3c420b05ec998813dba98a0ba7a7e",
+    "lines": 247
+  },
+  {
+    "path": "ValuedExchange/DisjointMain.lean",
+    "sha256": "3122621ff6d59827ccd898a195cd6a9fa03c07d5f365b070f45a00e9d1a4f482",
+    "lines": 75
+  },
+  {
+    "path": "ValuedExchange/Main.lean",
+    "sha256": "547ccecda052cb3813224124a4fb0f9b4c475274194f6f31b802322fe74ed9cb",
+    "lines": 86
+  },
+  {
+    "path": "ValuedExchange/MatchingAdjusted.lean",
+    "sha256": "c0b7bcc191d7f3101eb76e19692894a8262a81e821d7c8e37285e15122c23750",
+    "lines": 70
+  },
+  {
+    "path": "ValuedExchange/MatchingDefs.lean",
+    "sha256": "44285d3be0775b82ce3f74f366beb194bba08b185662a90a42b128b08e3662cb",
+    "lines": 179
+  },
+  {
+    "path": "ValuedExchange/MatchingGain.lean",
+    "sha256": "444ff4037cff7130961a05fff27328aafa5d82be244cd4526261cfd27a8f184b",
+    "lines": 94
+  },
+  {
+    "path": "ValuedExchange/MatchingUnique.lean",
+    "sha256": "a1be61fc4a473c3c50ec9035dd1ad466eb1646e8ab931c1781307831056bbdfb",
+    "lines": 156
+  },
+  {
+    "path": "ValuedExchange/MatchingUpper.lean",
+    "sha256": "842c1ee8c819bfbd01cef2dfcf6bce099ed90218c6991c68b01775a4743e71f9",
+    "lines": 85
+  },
+  {
+    "path": "ValuedExchange/MaxMean.lean",
+    "sha256": "963dfeeb590c9b3788545681a033c9e20710449c3f3b331434c3404aa1ec94e1",
+    "lines": 109
+  },
+  {
+    "path": "ValuedExchange/Opt.lean",
+    "sha256": "aaf5869bdf17f8d0d0330d3b325d232e2f8f451843af9eaf54035d8c1e3ad8ae",
+    "lines": 81
+  },
+  {
+    "path": "ValuedExchange/Pool.lean",
+    "sha256": "e86359efee410486920ba0286ef7bd9d3d0b34975787bbcad344763f8765252c",
+    "lines": 202
+  },
+  {
+    "path": "ValuedExchange/Potential.lean",
+    "sha256": "e0225d65ab7d4a8b92078e0daed5fc266711c8b213bed419c8064a573125132a",
+    "lines": 103
+  },
+  {
+    "path": "ValuedExchange/PriceSplit.lean",
+    "sha256": "363f49b8d81c4ba5f0a15837563fcf3602835b865344290a94ab84cdaeae3f14",
+    "lines": 127
+  },
+  {
+    "path": "ValuedExchange/SCC.lean",
+    "sha256": "ee01e50c4dd45132805e4358664da10f5f044b61887009ac7e9a944c1ae00e87",
+    "lines": 117
+  },
+  {
+    "path": "ValuedExchange/Strict.lean",
+    "sha256": "31758af86076ec6ff9353aae7356aa8dd1c14a2645302e1389c95c338ae54c9f",
+    "lines": 167
+  },
+  {
+    "path": "ValuedExchange/Terminal.lean",
+    "sha256": "b948a8821177d95e856ba5d2ebfcd5a6638dee9ea339443bc50ca9e957911af9",
+    "lines": 112
+  },
+  {
+    "path": "ValuedExchange/WalkBase.lean",
+    "sha256": "b99ce3ba6275ff17a5f0f18a52d53dba31cd29ef13e2f6043e1fe0ee76557bc1",
+    "lines": 127
+  },
+  {
+    "path": "ValuedExchange/WalkTrim.lean",
+    "sha256": "f8d43f4743b5946d3db244d713e693b34259639f70aca0d10cf9d5961de77641",
+    "lines": 137
+  }
+]

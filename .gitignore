@@ -1,0 +1,6 @@
+.lake/
+recheck/
+.DS_Store
+*.olean
+*.ilean
+proof.ndjson

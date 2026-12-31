@@ -1,0 +1,293 @@
+⚠ [2010/2139] Replayed ValuedExchange.Core
+warning: ValuedExchange/Core.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/Core.lean:192:0: 'ValuedExchange.local_to_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Core.lean:193:0: 'ValuedExchange.Valuation.cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Core.lean:194:0: 'ValuedExchange.Valuation.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2011/2139] Ran ValuedExchange.Core:irArts
+warning: ValuedExchange/Core.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Core.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2012/2139] Replayed ValuedExchange.Allocation
+warning: ValuedExchange/Allocation.lean:15:5: Variable name `hAB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hAB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ValuedExchange/Allocation.lean:50:26: Variable name `hPQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hPQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ValuedExchange/Allocation.lean:104:0: 'ValuedExchange.goal_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2014/2139] Replayed ValuedExchange.Pool
+info: ValuedExchange/Pool.lean:201:0: 'ValuedExchange.Pool.promote_other_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Pool.lean:202:0: 'ValuedExchange.Pool.initial_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2016/2139] Replayed ValuedExchange.Chart
+info: ValuedExchange/Chart.lean:99:0: 'ValuedExchange.chart_cap_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Chart.lean:100:0: 'ValuedExchange.chart_global_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2020/2139] Replayed ValuedExchange.Opt
+warning: ValuedExchange/Opt.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Opt.lean:22:0: automatically included section variable(s) unused in theorem `ValuedExchange.goal_of_promoted_allocation`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/Opt.lean:62:0: automatically included section variable(s) unused in theorem `ValuedExchange.bonus_sum`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ValuedExchange/Opt.lean:79:0: 'ValuedExchange.exists_partition_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Opt.lean:80:0: 'ValuedExchange.goal_of_promoted_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Opt.lean:81:0: 'ValuedExchange.bonus_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2021/2139] Ran ValuedExchange.Opt:irArts
+warning: ValuedExchange/Opt.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2022/2139] Replayed ValuedExchange.Strict
+info: ValuedExchange/Strict.lean:166:0: 'ValuedExchange.offset_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Strict.lean:167:0: 'ValuedExchange.special_caps_of_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2092/2139] Replayed ValuedExchange.SCC
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.List.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean:16:0: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.same_refl`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:19:0: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.same_symm`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:22:0: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.same_trans`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:26:0: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.same_of_two_arcs`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:30:0: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.same_of_bridge`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:34:0: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.reach_nonincrease`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:50:8: automatically included section variable(s) unused in theorem `ValuedExchange.SCC.mem_part`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/SCC.lean:108:8: Unused tactic linter: `change (part R y F).card < (part R y T).card` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ValuedExchange/SCC.lean:115:0: 'ValuedExchange.SCC.exists_more_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/SCC.lean:116:0: 'ValuedExchange.SCC.same_eq_of_nonincrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/SCC.lean:117:0: 'ValuedExchange.SCC.same_of_bridge' does not depend on any axioms
+⚠ [2093/2139] Ran ValuedExchange.SCC:irArts
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.List.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/SCC.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2094/2139] Replayed ValuedExchange.Terminal
+info: ValuedExchange/Terminal.lean:112:0: 'ValuedExchange.maximal_component_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2106/2139] Replayed ValuedExchange.Component
+warning: ValuedExchange/Component.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/Component.lean:155:0: 'ValuedExchange.component_price_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2107/2139] Ran ValuedExchange.Component:irArts
+warning: ValuedExchange/Component.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2108/2139] Replayed ValuedExchange.BonusOpt
+warning: ValuedExchange/BonusOpt.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/BonusOpt.lean:83:0: 'ValuedExchange.promote_bonus_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2109/2139] Ran ValuedExchange.BonusOpt:irArts
+warning: ValuedExchange/BonusOpt.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2110/2139] Replayed ValuedExchange.WalkBase
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Data.List.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/WalkBase.lean:125:0: 'ValuedExchange.Graph.delete_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/WalkBase.lean:126:0: 'ValuedExchange.Graph.adjusted_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/WalkBase.lean:127:0: 'ValuedExchange.Graph.split_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2111/2139] Ran ValuedExchange.WalkBase:irArts
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Data.List.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/WalkBase.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2112/2139] Replayed ValuedExchange.WalkTrim
+warning: ValuedExchange/WalkTrim.lean:36:14: This simp argument is unused:
+  P
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q] at hn ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ValuedExchange/WalkTrim.lean:39:17: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P] at hn ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ValuedExchange/WalkTrim.lean:74:47: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at hn
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ValuedExchange/WalkTrim.lean:98:19: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P] at hn ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ValuedExchange/WalkTrim.lean:135:0: 'ValuedExchange.Graph.closed_weight_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/WalkTrim.lean:136:0: 'ValuedExchange.Graph.simplify_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/WalkTrim.lean:137:0: 'ValuedExchange.Graph.tight_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2114/2139] Replayed ValuedExchange.Potential
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Union` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/Potential.lean:102:0: 'ValuedExchange.Graph.mem_listsUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Potential.lean:103:0: 'ValuedExchange.Graph.potential_of_noPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2115/2139] Ran ValuedExchange.Potential:irArts
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/Potential.lean: imports `Mathlib.Data.Finset.Union` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2116/2139] Replayed ValuedExchange.MaxMean
+warning: ValuedExchange/MaxMean.lean:20:0: automatically included section variable(s) unused in theorem `ValuedExchange.Graph.simpleCycle_length_pos`:
+  [Fintype E]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ValuedExchange/MaxMean.lean:108:0: 'ValuedExchange.Graph.mem_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MaxMean.lean:109:0: 'ValuedExchange.Graph.exists_shortest_maxMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2118/2139] Replayed ValuedExchange.MatchingDefs
+warning: ValuedExchange/MatchingDefs.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/MatchingDefs.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/MatchingDefs.lean:176:0: 'ValuedExchange.appendMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MatchingDefs.lean:177:0: 'ValuedExchange.removeMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MatchingDefs.lean:178:0: 'ValuedExchange.append_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MatchingDefs.lean:179:0: 'ValuedExchange.matchingFeasible_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2119/2139] Ran ValuedExchange.MatchingDefs:irArts
+warning: ValuedExchange/MatchingDefs.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/MatchingDefs.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2120/2139] Replayed ValuedExchange.MatchingGain
+warning: ValuedExchange/MatchingGain.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/MatchingGain.lean:92:0: 'ValuedExchange.matchingGain_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MatchingGain.lean:93:0: 'ValuedExchange.matchingGain_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MatchingGain.lean:94:0: 'ValuedExchange.uniqueMaxMatching_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2121/2139] Ran ValuedExchange.MatchingGain:irArts
+warning: ValuedExchange/MatchingGain.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2122/2139] Replayed ValuedExchange.MatchingUpper
+info: ValuedExchange/MatchingUpper.lean:85:0: 'ValuedExchange.matching_gain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2124/2139] Replayed ValuedExchange.MatchingUnique
+info: ValuedExchange/MatchingUnique.lean:156:0: 'ValuedExchange.unique_max_matching_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2126/2139] Replayed ValuedExchange.CycleMatching
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Data.List.Nodup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean:15:0: automatically included section variable(s) unused in theorem `ValuedExchange.Graph.rotate_simpleCycle`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/CycleMatching.lean:87:8: automatically included section variable(s) unused in theorem `_private.ValuedExchange.CycleMatching.0.ValuedExchange.Graph.split_last_aux`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/CycleMatching.lean:98:8: automatically included section variable(s) unused in theorem `_private.ValuedExchange.CycleMatching.0.ValuedExchange.Graph.finish_mem_or_eq`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ValuedExchange/CycleMatching.lean:230:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ValuedExchange/CycleMatching.lean:246:0: 'ValuedExchange.Graph.cycle_matchings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/CycleMatching.lean:247:0: 'ValuedExchange.Graph.unique_max_tight_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2127/2139] Ran ValuedExchange.CycleMatching:irArts
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Data.List.Nodup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ValuedExchange/CycleMatching.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2128/2139] Replayed ValuedExchange.MatchingAdjusted
+info: ValuedExchange/MatchingAdjusted.lean:69:0: 'ValuedExchange.uniqueMax_of_adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/MatchingAdjusted.lean:70:0: 'ValuedExchange.paired_gain_pos_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2130/2139] Replayed ValuedExchange.PriceSplit
+warning: ValuedExchange/PriceSplit.lean:9:8: automatically included section variable(s) unused in theorem `_private.ValuedExchange.PriceSplit.0.ValuedExchange.transfer_pair_partition`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ValuedExchange/PriceSplit.lean:127:0: 'ValuedExchange.common_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2132/2139] Replayed ValuedExchange.DisjointMain
+info: ValuedExchange/DisjointMain.lean:75:0: 'ValuedExchange.exact_one_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2134/2139] Replayed ValuedExchange.Main
+warning: ValuedExchange/Main.lean:8:0: automatically included section variable(s) unused in theorem `ValuedExchange.lift_transfer_common`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ValuedExchange/Main.lean:85:0: 'ValuedExchange.lift_transfer_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Main.lean:86:0: 'ValuedExchange.exact_one_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2136/2139] Built ValuedExchange.Complement (1.5s)
+warning: ValuedExchange/Complement.lean: imports `Mathlib.Algebra.Order.Monoid.Unbundled.WithTop` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ValuedExchange/Complement.lean:195:0: 'ValuedExchange.exact_one_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Complement.lean:196:0: 'ValuedExchange.exact_one_complement_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Complement.lean:197:0: 'ValuedExchange.Valuation.ofWithBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Complement.lean:198:0: 'ValuedExchange.withBot_exact_one_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ValuedExchange/Complement.lean:199:0: 'ValuedExchange.withBot_exact_one_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2137/2139] Ran ValuedExchange.Complement:irArts
+warning: ValuedExchange/Complement.lean: imports `Mathlib.Algebra.Order.Monoid.Unbundled.WithTop` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2138/2139] Built ValuedExchange (1.3s)
+Build completed successfully (2139 jobs).
