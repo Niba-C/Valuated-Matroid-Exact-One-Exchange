@@ -12,7 +12,7 @@
 \newcommand{\wt}{\operatorname{wt}}
 
 \title{An exact-one symmetric exchange theorem for valuated matroids}
-\author{Shaohang Ni}
+\author{Shaohang Ni\thanks{Beijing Institute of Technology, Beijing, China. Email: \href{mailto:1120241342@bit.edu.cn}{\nolinkurl{1120241342@bit.edu.cn}}.}}
 \date{31 December 2026}
 
 \begin{document}
@@ -518,14 +518,11 @@ symmetric exchanges.
 \paragraph{Formal verification.}
 The main theorem, its arbitrary-overlap reduction, the complement formulation of the Oki--Schwarcz proposition, and the literal $\R\cup\{-\infty\}$ support adapter have been formalized in Lean 4.36.0. The full native build completed 2,139 jobs. The final declarations, including \texttt{exact\_one\_exchange} and \texttt{withBot\_exact\_one\_exchange}, use only the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The exact export of ten named declarations (917,369 records) passed two independent checkers: nanoda checked 10,704 declarations with no typechecking errors, and con-ron accepted 9,840 declarations in verified mode. Both exited successfully; nanoda emitted one pretty-printer diagnostic. The proof source and replay scripts accompany this manuscript. The lower-range corollary is an ordinary mathematical consequence, not a separately kernel-checked declaration. The ordinary proof also received an independent GPT-6.3 Astra senior review. The manuscript has not undergone human peer review, and no priority claim is made.
 
-\paragraph{Acknowledgments and AI disclosure.}
-The research was initiated and coordinated by Shaohang Ni.
-OpenAI's ChatGPT Dot (nicknamed Seed), using GPT reasoning-model
-assistance including GPT-6.3 Astra and GPT-6.2 Astra,
-was used to develop, check and refine the mathematical
-argument and its formalization. The independent AI review
-and proof-checking work is distinguished from human
-peer review.
+\paragraph{Code and verification availability.} The proof sources and verification records are archived at the \href{https://github.com/Niba-C/Valuated-Matroid-Exact-One-Exchange/tree/5e22081a326bb743ef056ee2d6ecc96b21b19ded}{pinned proof-source revision}. The present editorial revision leaves the mathematical proof sources and historical verification evidence unchanged.
+
+\paragraph{AI declaration and author contributions.} Shaohang Ni initiated and organized the project, provided computing resources and coordinated reviews. GPT-6.2 Astra agents coordinated by OpenAI's ChatGPT Dot (Seed) carried out most of the mathematical proof development, Lean formalization, AI review and initial drafting. GPT-6.3 Astra in Codex reviewed the mathematics.
+
+\paragraph{Author responsibility.} Responsibility for the article rests with the human author. No independent human verification of the full proof or journal peer review is claimed.
 
 \clearpage
 \begin{thebibliography}{99}
